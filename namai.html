@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AR Viewer - Model A</title>
+
+    <link rel="stylesheet" href="./styles/viewer.css" />
+
+    <script
+      type="module"
+      src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"
+    ></script>
+  </head>
+  <body>
+    <model-viewer
+      id="viewer"
+      src="./src/namai.glb"
+      ios-src="./src/namai.usdz"
+      alt="A 3D model"
+      ar
+      ar-modes="webxr scene-viewer quick-look"
+      camera-controls
+      auto-rotate
+      shadow-intensity="1"
+      environment-image="neutral"
+    >
+      <div slot="poster" class="poster"><div class="spinner"></div></div>
+      <button slot="ar-button" id="ar-button">ARで表示</button>
+    </model-viewer>
+
+    <script src="./scripts/viewer.js"></script>
+  </body>
+</html>
